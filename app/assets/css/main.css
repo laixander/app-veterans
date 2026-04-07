@@ -4,6 +4,8 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
 
+@source "../../../tailwind.config.ts";
+
 @theme static {
     --font-sans: 'Geist', sans-serif;
     --font-mono: 'Geist Mono', monospace;
